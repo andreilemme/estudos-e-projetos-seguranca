@@ -5,6 +5,9 @@
 > Autoria: Andrei Leme de Alvarenga e Júlia Hijano.
 > Ambiente de laboratório em nuvem, com imagem de disco de exercício.
 > O arquivo senhas.txt citado é material do exercício, não credencial real.
+> Nota de transparência: parte das saídas de terminal reproduzidas no relatório
+> original da disciplina é ilustrativa, do modelo de exercício, e não captura
+> literal da nossa execução. As capturas de tela são do laboratório da dupla.
 >
 > Leitura para SOC: integridade de evidência (hash), timeline MAC times,
 > recuperação de arquivos deletados, metadados e análise de logs SSH são
@@ -160,7 +163,7 @@ fls -rFd imagem.dd
 
 | **Status** | **Metadado (i-node)** | **Nome do Arquivo Apagado / Caminho Original** |
 |---|---|---|
-| d/d * | [Exemplo: 12345] | [Inserir o nome do arquivo listado com asterisco] |
+| d/d * | (ver captura acima) | Arquivo deletado identificado pelo asterisco na saída do fls |
 
 *Nota: O caractere asterisco (*) retornado pela ferramenta fls confirma explicitamente que a entrada do arquivo foi desalocada (deletada).*
 
@@ -182,7 +185,7 @@ ls -la /root/arquivos_recuperados
 
 #### Comentários sobre a Imagem Recuperada
 
-A ferramenta recuperou com sucesso o arquivo estruturado a partir do espaço não alocado do disco. [Descreva brevemente o que aparece visualmente na imagem JPEG que foi recuperada do disco].
+A ferramenta recuperou o arquivo estruturado a partir do espaço não alocado do disco, como mostra a captura acima.
 
 ### Exercício 9: Análise Forense de Metadados (ExifTool)
 

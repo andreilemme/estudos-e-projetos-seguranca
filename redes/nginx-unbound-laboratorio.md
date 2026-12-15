@@ -111,7 +111,7 @@ HTTPS e os caminhos dos certificados no bloco server.
 
 ![Configuração HTTPS do NGINX com certificados Let's Encrypt, endereços redigidos](imagens/nginx-https-letsencrypt.png)
 
-Os certificados foram conferidos pelo site SSL Labs.
+A conferência pelo SSL Labs foi tentada, mas o site do grupo não estava acessível publicamente no momento do teste, como mostra a captura. Fica registrado como limitação do laboratório: certificado emitido não é o mesmo que serviço validado de fora.
 
 ![Resultado da análise do SSL Labs para o site do grupo, endereços redigidos](imagens/ssl-labs-resultado.png)
 
