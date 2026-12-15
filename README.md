@@ -30,6 +30,7 @@ arquivo. Nenhum material de empregador é publicado aqui.
 |---|---|
 | [OWASP Risk Rating: CVE-2022-22186](gestao-de-vulnerabilidades/owasp-risk-rating-cve-2022-22186.md) | Priorização de uma CVE real com a metodologia OWASP, separando fato de hipótese e comparando com o CVSS |
 | [CVSS 3.1: CVE-2022-22186](gestao-de-vulnerabilidades/cvss-31-cve-2022-22186.md) | Vetor base justificado métrica a métrica, divergência FIRST/fabricante vs. NVD e simulações temporal e ambiental da mesma CVE |
+| [Escalonamento de privilégio no Windows](gestao-de-vulnerabilidades/escalonamento-privilegios-windows.md) | Três CVEs reais de escalonamento local (ks.sys, afd.sys e WER) com impacto, exploração, prevenção e fontes primárias |
 
 ### Modelagem de ameaças
 
@@ -43,6 +44,7 @@ arquivo. Nenhum material de empregador é publicado aqui.
 |---|---|
 | [Rede hospitalar multissede](redes/rede-hospitalar-multissede.md) | Projeto completo de rede hospitalar em grupo: segmentação de IoMT, VLANs, QoS, SD-WAN com IPsec, cronograma e orçamento estimado |
 | [Firewalls: fundamentos](redes/firewalls-fundamentos.md) | Estudo conceitual de tipos de firewall, regras de entrada e saída, DMZ e segmentação, com casos Target e Capital One e limites do perímetro |
+| [NGINX e Unbound: laboratório](redes/nginx-unbound-laboratorio.md) | Servidor web em grupo com logs protegidos e GoAccess, HTTPS com Let's Encrypt e DNS recursivo próprio com Unbound |
 
 ### Estudos de caso
 
@@ -50,6 +52,13 @@ arquivo. Nenhum material de empregador é publicado aqui.
 |---|---|
 | [WannaCry (2017)](estudos-de-caso/wannacry-2017.md) | Investigação do incidente: vetor SMBv1/EternalBlue, propagação, impacto no NHS e lições para gestão de patches |
 | [PCN em interrupção crítica](estudos-de-caso/pcn-continuidade.md) | Continuidade de negócio com RTO, MTD, gestão de crise e testes, em cenário fictício de telecom |
+| [Falhas de concorrência e CVEs](estudos-de-caso/falhas-concorrencia-cves.md) | Race condition, sincronização, livelock e starvation ligados a CVEs reais, com a forma de prevenção de cada falha |
+
+### Criptografia
+
+| Estudo | O que mostra |
+|---|---|
+| [Laboratório RSA e GnuPG](criptografia/rsa-gnupg-laboratorio.md) | RSA demonstrado em Python, chaves GnuPG com servidor SKS, arquivo cifrado, hashes, assinatura digital, Telnet vs. SSH no Wireshark e certificados SSL |
 
 ### Laboratório de pentest
 
@@ -70,5 +79,6 @@ arquivo. Nenhum material de empregador é publicado aqui.
 ## Sobre os trabalhos em grupo
 
 Alguns estudos foram produzidos em grupo na FATEC e creditam os coautores no
-próprio arquivo: Júlia Hijano (perícia forense, rede hospitalar e PCN) e
-Abner Gardino (rede hospitalar).
+próprio arquivo: Júlia Hijano (perícia forense, rede hospitalar e PCN),
+Abner Gardino (rede hospitalar), Fabio Junio da Silva Mendes (laboratório
+de criptografia) e o Grupo 3 (NGINX e Unbound).
