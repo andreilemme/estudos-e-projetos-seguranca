@@ -29,6 +29,7 @@ arquivo. Nenhum material de empregador é publicado aqui.
 | Estudo | O que mostra |
 |---|---|
 | [OWASP Risk Rating: CVE-2022-22186](gestao-de-vulnerabilidades/owasp-risk-rating-cve-2022-22186.md) | Priorização de uma CVE real com a metodologia OWASP, separando fato de hipótese e comparando com o CVSS |
+| [CVSS 3.1: CVE-2022-22186](gestao-de-vulnerabilidades/cvss-31-cve-2022-22186.md) | Vetor base justificado métrica a métrica, divergência FIRST/fabricante vs. NVD e simulações temporal e ambiental da mesma CVE |
 
 ### Modelagem de ameaças
 
@@ -41,6 +42,7 @@ arquivo. Nenhum material de empregador é publicado aqui.
 | Estudo | O que mostra |
 |---|---|
 | [Rede hospitalar multissede](redes/rede-hospitalar-multissede.md) | Projeto completo de rede hospitalar em grupo: segmentação de IoMT, VLANs, QoS, SD-WAN com IPsec, cronograma e orçamento estimado |
+| [Firewalls: fundamentos](redes/firewalls-fundamentos.md) | Estudo conceitual de tipos de firewall, regras de entrada e saída, DMZ e segmentação, com casos Target e Capital One e limites do perímetro |
 
 ### Estudos de caso
 
